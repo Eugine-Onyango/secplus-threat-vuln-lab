@@ -1,0 +1,9 @@
+# Private study notes (local-only, never pushed to GitHub)
+notes/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log

